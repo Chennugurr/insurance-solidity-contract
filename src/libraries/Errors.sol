@@ -1,0 +1,38 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.24;
+
+error ZeroAddress();
+error ZeroAmount();
+error InvalidProduct();
+error ProductInactive();
+error InvalidCoverageAmount();
+error InvalidDuration();
+error InvalidTimeWindow();
+error PolicyNotFound();
+error PolicyNotActive();
+error InvalidPolicyStatus();
+error NotPolicyholder();
+error ClaimWindowClosed();
+error ClaimAlreadySubmitted();
+error ClaimAlreadySettled();
+error OracleResultMissing();
+error OracleResultNotFinalized();
+error OracleResultStale();
+error OracleObservationOutsideCoverage();
+error TriggerNotMet();
+error InsufficientReserve();
+error InsufficientAvailableReserve();
+error ProductExposureExceeded();
+error TotalExposureExceeded();
+error InvalidFeeRate();
+error InvalidPremiumRate();
+error InvalidRiskId();
+error FinalizedResultCannotBeOverwritten();
+error TransferFailed();
+error InvalidTokenDecimals();
+error Unauthorized();
+error InvalidDataHash();
+error InvalidOracleAnswer();
+error PaymentTokenRescueBlocked();
+error InvalidPricingModel();
+error InvalidPremiumTier();
